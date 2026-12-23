@@ -18,7 +18,8 @@ window.REHAB_DATA = [
         "phone": "043-291-8114",
         "sources": "https://pf.kakao.com/_xeKxnQK",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재 전문재활인증의료기관. 뇌신경 및 관절 재활 특화. 공식 소식은 카카오톡 채널 참고."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재 전문재활인증의료기관. 뇌신경 및 관절 재활 특화. 공식 소식은 카카오톡 채널 참고.",
+        "category": "회복기 지정"
     },
     {
         "id": "2",
@@ -39,7 +40,8 @@ window.REHAB_DATA = [
         "phone": "043-263-0111",
         "sources": "http://www.imrh.kr/",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 근로복지공단 산재 재활인증기관. 보건복지부 장관 표창 수상, 재활 및 소아재활 특화 병동 운영."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 근로복지공단 산재 재활인증기관. 보건복지부 장관 표창 수상, 재활 및 소아재활 특화 병동 운영.",
+        "category": "회복기 지정"
     },
     {
         "id": "3",
@@ -60,7 +62,8 @@ window.REHAB_DATA = [
         "phone": "043-211-9000",
         "sources": "http://청주재활병원.com",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관 및 산재 재활인증기관. 로봇 재활 치료기 도입 및 간호간병통합서비스 병동 운영."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관 및 산재 재활인증기관. 로봇 재활 치료기 도입 및 간호간병통합서비스 병동 운영.",
+        "category": "회복기 지정"
     },
     {
         "id": "4",
@@ -81,7 +84,8 @@ window.REHAB_DATA = [
         "phone": "043-265-0071",
         "sources": "https://micromedicalcenter.com/rehabilitation/",
         "verification": "보건복지부/HIRA 확인",
-        "notes": "구 마이크로요양병원에서 종별 전환을 통해 제3기 회복기 재활의료기관으로 신규 지정됨. 마이크로병원(정형외과 등)과의 연계 강점."
+        "notes": "구 마이크로요양병원에서 종별 전환을 통해 제3기 회복기 재활의료기관으로 신규 지정됨. 마이크로병원(정형외과 등)과의 연계 강점.",
+        "category": "회복기 지정"
     },
     {
         "id": "5",
@@ -102,7 +106,8 @@ window.REHAB_DATA = [
         "phone": "043-269-6114",
         "sources": "https://www.cbnuh.or.kr/",
         "verification": "HIRA/공단 확인",
-        "notes": "충북 유일의 상급종합병원이자 지역 거점 의료기관. 급성기 수술 후 조기 재활 치료 시스템이 매우 우수함. 산재보험 전문재활인증."
+        "notes": "충북 유일의 상급종합병원이자 지역 거점 의료기관. 급성기 수술 후 조기 재활 치료 시스템이 매우 우수함. 산재보험 전문재활인증.",
+        "category": "비회복기 병원"
     },
     {
         "id": "6",
@@ -123,7 +128,8 @@ window.REHAB_DATA = [
         "phone": "043-279-0114",
         "sources": "https://www.cjmc.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "충청북도 도립 공공병원으로 합리적인 진료비와 전문적인 재활센터 인프라 보유. 공공재활 및 물리치료 활성화."
+        "notes": "충청북도 도립 공공병원으로 합리적인 진료비와 전문적인 재활센터 인프라 보유. 공공재활 및 물리치료 활성화.",
+        "category": "비회복기 병원"
     },
     {
         "id": "7",
@@ -144,7 +150,8 @@ window.REHAB_DATA = [
         "phone": "043-219-8000",
         "sources": "http://www.ccmc.or.kr",
         "verification": "HIRA 확인",
-        "notes": "청주 북부 권역의 대표적인 가톨릭계 종합병원. 뇌신경 센터 등과의 긴밀한 협진으로 빠른 초기 재활 시행."
+        "notes": "청주 북부 권역의 대표적인 가톨릭계 종합병원. 뇌신경 센터 등과의 긴밀한 협진으로 빠른 초기 재활 시행.",
+        "category": "비회복기 병원"
     },
     {
         "id": "8",
@@ -165,7 +172,8 @@ window.REHAB_DATA = [
         "phone": "043-221-5000",
         "sources": "http://5388hyosunghospital.com",
         "verification": "HIRA 확인",
-        "notes": "청주 금천동 소재 종합병원. 재활의학과 전문의 상주 및 물리치료, 작업치료, 도수치료 프로그램 제공."
+        "notes": "청주 금천동 소재 종합병원. 재활의학과 전문의 상주 및 물리치료, 작업치료, 도수치료 프로그램 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "9",
@@ -186,7 +194,8 @@ window.REHAB_DATA = [
         "phone": "043-220-8000",
         "sources": "http://www.cjshospital.co.kr/",
         "verification": "HIRA 확인",
-        "notes": "청주시가 설립한 공공 요양병원. 합리적 비용으로 전문 재활의학과 전문의의 장기 요양 및 기능 회복 재활 제공."
+        "notes": "청주시가 설립한 공공 요양병원. 합리적 비용으로 전문 재활의학과 전문의의 장기 요양 및 기능 회복 재활 제공.",
+        "category": "요양병원"
     },
     {
         "id": "10",
@@ -207,7 +216,8 @@ window.REHAB_DATA = [
         "phone": "043-296-5000",
         "sources": "http://www.cjtop.co.kr",
         "verification": "HIRA 확인",
-        "notes": "재활의학과 전문의 상주로 체계적인 노인 요양 및 만성기 재활 치료를 동시에 진행."
+        "notes": "재활의학과 전문의 상주로 체계적인 노인 요양 및 만성기 재활 치료를 동시에 진행.",
+        "category": "요양병원"
     },
     {
         "id": "11",
@@ -228,7 +238,8 @@ window.REHAB_DATA = [
         "phone": "043-284-7533",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "청주 지웰시티 인근에 위치한 비수술적 통증재활 특화 의원. 자세 교정 및 물리치료 프로그램 운영."
+        "notes": "청주 지웰시티 인근에 위치한 비수술적 통증재활 특화 의원. 자세 교정 및 물리치료 프로그램 운영.",
+        "category": "의원"
     },
     {
         "id": "12",
@@ -249,7 +260,8 @@ window.REHAB_DATA = [
         "phone": "043-234-3433",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "삼성서울병원 출신 전문의 진료. 정밀 신경차단술 및 1:1 도수치료실 보유."
+        "notes": "삼성서울병원 출신 전문의 진료. 정밀 신경차단술 및 1:1 도수치료실 보유.",
+        "category": "의원"
     },
     {
         "id": "13",
@@ -270,7 +282,8 @@ window.REHAB_DATA = [
         "phone": "043-273-1122",
         "sources": "http://ysrehab.com",
         "verification": "HIRA 확인",
-        "notes": "체형 분석기를 활용한 맞춤형 교정 치료 및 고주파 도수치료 특화."
+        "notes": "체형 분석기를 활용한 맞춤형 교정 치료 및 고주파 도수치료 특화.",
+        "category": "의원"
     },
     {
         "id": "14",
@@ -291,7 +304,8 @@ window.REHAB_DATA = [
         "phone": "043-715-8575",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "청주 율량지구 베리돈타워 위치. 쾌적한 1:1 도수치료 공간과 충격파 치료기 다수 완비."
+        "notes": "청주 율량지구 베리돈타워 위치. 쾌적한 1:1 도수치료 공간과 충격파 치료기 다수 완비.",
+        "category": "의원"
     },
     {
         "id": "15",
@@ -312,7 +326,8 @@ window.REHAB_DATA = [
         "phone": "043-840-8200",
         "sources": "https://www.kuh.co.kr/",
         "verification": "HIRA 확인",
-        "notes": "충주 및 충북 북부 지역의 대표적인 대학 부속 종합병원. 재활의학과 전문의 및 대규모 재활치료실 운영."
+        "notes": "충주 및 충북 북부 지역의 대표적인 대학 부속 종합병원. 재활의학과 전문의 및 대규모 재활치료실 운영.",
+        "category": "비회복기 병원"
     },
     {
         "id": "16",
@@ -333,7 +348,8 @@ window.REHAB_DATA = [
         "phone": "043-852-9119",
         "sources": "https://cjmirae.com",
         "verification": "HIRA 확인",
-        "notes": "의료법인 대성의료재단 충주미래병원. 전문 재활치료사 다수 근무, 넓은 운동/작업치료실 및 연하장애 치료 도입."
+        "notes": "의료법인 대성의료재단 충주미래병원. 전문 재활치료사 다수 근무, 넓은 운동/작업치료실 및 연하장애 치료 도입.",
+        "category": "비회복기 병원"
     },
     {
         "id": "17",
@@ -354,7 +370,8 @@ window.REHAB_DATA = [
         "phone": "043-855-9393",
         "sources": "http://www.cjnoin.com",
         "verification": "HIRA 확인",
-        "notes": "충주시가 건립한 노인전문 시립 병원. 재활의학과 전문의 지도하에 안전하고 따뜻한 물리치료 및 작업치료 시행."
+        "notes": "충주시가 건립한 노인전문 시립 병원. 재활의학과 전문의 지도하에 안전하고 따뜻한 물리치료 및 작업치료 시행.",
+        "category": "요양병원"
     },
     {
         "id": "18",
@@ -375,7 +392,8 @@ window.REHAB_DATA = [
         "phone": "043-855-7588",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "충주 터미널 인근에 위치하여 접근성이 높음. 1:1 도수치료 및 체외충격파 등 통증·재활 클리닉 특화."
+        "notes": "충주 터미널 인근에 위치하여 접근성이 높음. 1:1 도수치료 및 체외충격파 등 통증·재활 클리닉 특화.",
+        "category": "의원"
     },
     {
         "id": "19",
@@ -396,7 +414,8 @@ window.REHAB_DATA = [
         "phone": "043-848-7582",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "충주 칠금동에 위치한 의원으로 만성 통증 환자 대상의 물리치료와 신경블록 치료 제공."
+        "notes": "충주 칠금동에 위치한 의원으로 만성 통증 환자 대상의 물리치료와 신경블록 치료 제공.",
+        "category": "의원"
     },
     {
         "id": "20",
@@ -417,7 +436,8 @@ window.REHAB_DATA = [
         "phone": "043-640-7600",
         "sources": "https://www.seoulhp.co.kr/",
         "verification": "HIRA 확인",
-        "notes": "제천 지역을 책임지는 거점 종합병원. 운동치료실 및 작업치료실을 갖춘 전문 재활 치료 제공."
+        "notes": "제천 지역을 책임지는 거점 종합병원. 운동치료실 및 작업치료실을 갖춘 전문 재활 치료 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "21",
@@ -438,7 +458,8 @@ window.REHAB_DATA = [
         "phone": "043-640-8114",
         "sources": "https://www.mjh.or.kr",
         "verification": "HIRA 확인",
-        "notes": "재활의학과 전문의 진료. 심뇌혈관센터 연계로 뇌졸중 발병 초기부터 집중적인 급성기 재활 치료 제공."
+        "notes": "재활의학과 전문의 진료. 심뇌혈관센터 연계로 뇌졸중 발병 초기부터 집중적인 급성기 재활 치료 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "22",
@@ -459,7 +480,8 @@ window.REHAB_DATA = [
         "phone": "043-653-7700",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "제천 청전동 소재 요양병원. 재활의학과 전문의 지도하에 운동치료실, 작업치료실을 운영하며 고령 환자 집중 케어."
+        "notes": "제천 청전동 소재 요양병원. 재활의학과 전문의 지도하에 운동치료실, 작업치료실을 운영하며 고령 환자 집중 케어.",
+        "category": "요양병원"
     },
     {
         "id": "23",
@@ -480,7 +502,8 @@ window.REHAB_DATA = [
         "phone": "043-644-1119",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "제천 시내에 위치하여 고령 환자들의 통증 조절 및 관절 기능 회복 물리치료 제공."
+        "notes": "제천 시내에 위치하여 고령 환자들의 통증 조절 및 관절 기능 회복 물리치료 제공.",
+        "category": "의원"
     },
     {
         "id": "24",
@@ -501,7 +524,8 @@ window.REHAB_DATA = [
         "phone": "043-542-7582",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "마취통증의학과 중심이나 보은 지역에서 어르신들의 만성 통증 완화와 기능 회복 물리치료를 집중 제공."
+        "notes": "마취통증의학과 중심이나 보은 지역에서 어르신들의 만성 통증 완화와 기능 회복 물리치료를 집중 제공.",
+        "category": "의원"
     },
     {
         "id": "25",
@@ -522,7 +546,8 @@ window.REHAB_DATA = [
         "phone": "043-731-7588",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "옥천 내 대표적인 비수술적 통증재활치료 의원. 정밀 진단 후 개별 물리치료 시행."
+        "notes": "옥천 내 대표적인 비수술적 통증재활치료 의원. 정밀 진단 후 개별 물리치료 시행.",
+        "category": "의원"
     },
     {
         "id": "26",
@@ -543,7 +568,8 @@ window.REHAB_DATA = [
         "phone": "043-745-7588",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "영동군 내에서 전문의를 통한 정교한 관절 및 신경 재활, 물리치료 처방이 가능한 유일한 곳."
+        "notes": "영동군 내에서 전문의를 통한 정교한 관절 및 신경 재활, 물리치료 처방이 가능한 유일한 곳.",
+        "category": "의원"
     },
     {
         "id": "27",
@@ -564,7 +590,8 @@ window.REHAB_DATA = [
         "phone": "043-838-2600",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "증평 지역 유일의 재활의학과 의원. 최신 물리치료기기와 넓은 도수치료실 보유."
+        "notes": "증평 지역 유일의 재활의학과 의원. 최신 물리치료기기와 넓은 도수치료실 보유.",
+        "category": "의원"
     },
     {
         "id": "28",
@@ -585,7 +612,8 @@ window.REHAB_DATA = [
         "phone": "043-534-7117",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "진천군 진천읍 중심가 위치. 고령 환자 및 직장인을 위한 도수·물리치료 처방 및 통증 클리닉 운영."
+        "notes": "진천군 진천읍 중심가 위치. 고령 환자 및 직장인을 위한 도수·물리치료 처방 및 통증 클리닉 운영.",
+        "category": "의원"
     },
     {
         "id": "29",
@@ -606,7 +634,8 @@ window.REHAB_DATA = [
         "phone": "043-830-5400",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "괴산 유일의 거점 병원으로 대규모 재활치료 시설을 갖추고 시골 고령 환자들에게 전문 재활 서비스를 제공."
+        "notes": "괴산 유일의 거점 병원으로 대규모 재활치료 시설을 갖추고 시골 고령 환자들에게 전문 재활 서비스를 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "30",
@@ -627,7 +656,8 @@ window.REHAB_DATA = [
         "phone": "043-879-0300",
         "sources": "http://www.kkot.or.kr",
         "verification": "HIRA 확인",
-        "notes": "꽃동네 내 복지 의료기관으로 소외 계층 및 만성 요양 환자 중심의 따뜻한 돌봄과 만성 물리치료 제공."
+        "notes": "꽃동네 내 복지 의료기관으로 소외 계층 및 만성 요양 환자 중심의 따뜻한 돌봄과 만성 물리치료 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "31",
@@ -648,7 +678,8 @@ window.REHAB_DATA = [
         "phone": "043-878-8600",
         "sources": "http://www.goodmorninghp.co.kr/",
         "verification": "HIRA 확인",
-        "notes": "음성 대소면 위치. 재활의학과 전문의 상주로 체계적 물리치료 및 노인 전문 만성기 재활 운영."
+        "notes": "음성 대소면 위치. 재활의학과 전문의 상주로 체계적 물리치료 및 노인 전문 만성기 재활 운영.",
+        "category": "요양병원"
     },
     {
         "id": "32",
@@ -669,6 +700,7 @@ window.REHAB_DATA = [
         "phone": "043-421-7588",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "재활의학과 전문의는 없으나 물리치료실이 잘 완비되어 단양 지역 어르신들의 재활 물리치료 거점으로 기능."
+        "notes": "재활의학과 전문의는 없으나 물리치료실이 잘 완비되어 단양 지역 어르신들의 재활 물리치료 거점으로 기능.",
+        "category": "의원"
     }
 ];
